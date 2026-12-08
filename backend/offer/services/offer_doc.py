@@ -3,7 +3,7 @@ import os
 from datetime import datetime
 
 from django.shortcuts import get_object_or_404
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx.shared import Mm
 from quickoffer.settings import BASE_DIR
 

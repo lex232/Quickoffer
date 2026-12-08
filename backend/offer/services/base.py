@@ -1,7 +1,7 @@
 import io
 import os
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from quickoffer.settings import BASE_DIR
 from django.http import HttpResponse
 

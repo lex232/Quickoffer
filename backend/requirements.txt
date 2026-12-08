@@ -31,7 +31,7 @@ djangorestframework-simplejwt==4.8.0
 djoser==2.1.0
 docutils==0.19
 docxcompose==1.4.0
-docxtpl==0.17.0
+docform==1.1.0
 fonttools==4.38.0
 gunicorn==21.2.0
 h11==0.14.0
